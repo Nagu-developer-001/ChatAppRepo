@@ -56,7 +56,7 @@ io.on("connection", async (socket) => {
     io.emit("chat message", msg, saved._id.toString(),socket.id);
 
     // ✅ ACK to sender
-    callback();
+    callback();;
   });
 
   // ✅ Recovery logic
